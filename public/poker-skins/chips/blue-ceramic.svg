@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="ceramic" cx="28%" cy="20%" r="84%">
+      <stop stop-color="#79b6d8"/><stop offset="0.42" stop-color="#2875a9"/><stop offset="1" stop-color="#123b67"/>
+    </radialGradient>
+    <radialGradient id="label" cx="36%" cy="28%" r="76%">
+      <stop stop-color="#f9fcf9"/><stop offset="1" stop-color="#d2dee3"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#acd8e7"/><stop offset="0.5" stop-color="#256a9b"/><stop offset="1" stop-color="#103354"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="66" r="59" fill="#0a233e" opacity="0.5"/>
+  <circle cx="64" cy="63" r="57" fill="url(#edge)" stroke="#153f69" stroke-width="2"/>
+  <circle cx="64" cy="62" r="51" fill="url(#ceramic)" stroke="#c8e4e8" stroke-width="1.5"/>
+  <g fill="#e4edf0" stroke="#a5c7d0" stroke-width="0.7">
+    <path id="spot" d="M57 12h14v17H57z"/>
+    <use href="#spot" transform="rotate(45 64 62)"/><use href="#spot" transform="rotate(90 64 62)"/>
+    <use href="#spot" transform="rotate(135 64 62)"/><use href="#spot" transform="rotate(180 64 62)"/>
+    <use href="#spot" transform="rotate(225 64 62)"/><use href="#spot" transform="rotate(270 64 62)"/>
+    <use href="#spot" transform="rotate(315 64 62)"/>
+  </g>
+  <circle cx="64" cy="62" r="37" fill="#16486f" stroke="#d5e7e9" stroke-width="2"/>
+  <circle cx="64" cy="62" r="31" fill="url(#label)" stroke="#23527b" stroke-width="1.5"/>
+  <circle cx="64" cy="62" r="26" fill="none" stroke="#8fb9cb" stroke-width="1"/>
+  <path d="M64 44c-7 9-17 16-17 24 0 7 5 12 11 12 3 0 5-1 6-3 1 2 3 3 6 3 6 0 11-5 11-12 0-8-10-15-17-24Z" fill="#23638e"/>
+  <path d="M60 77h8l5 9H55Z" fill="#23638e"/>
+  <path d="M28 38c18-25 53-30 77-7" fill="none" stroke="#fff" stroke-opacity="0.64" stroke-width="2" stroke-linecap="round"/>
+</svg>

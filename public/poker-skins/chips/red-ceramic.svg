@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="rim" x2="0" y2="1"><stop stop-color="#bc4851"/><stop offset=".55" stop-color="#9a2e3a"/><stop offset="1" stop-color="#742631"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="8" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+    <clipPath id="face"><circle cx="64" cy="62" r="50"/></clipPath>
+  </defs>
+  <circle cx="64" cy="66" r="58" fill="#32191a" opacity=".38"/>
+  <circle cx="64" cy="63" r="56" fill="url(#rim)" stroke="#67242d" stroke-width="1.5"/>
+  <circle cx="64" cy="62" r="51" fill="#a73742" stroke="#c97378" stroke-width="1"/>
+  <g fill="#dfd1be">
+    <path id="bar" d="M59 11h10v18H59z"/>
+    <use href="#bar" transform="rotate(90 64 62)"/><use href="#bar" transform="rotate(180 64 62)"/><use href="#bar" transform="rotate(270 64 62)"/>
+  </g>
+  <circle cx="64" cy="62" r="43" fill="none" stroke="#e6bdad" stroke-opacity=".55" stroke-width="1"/>
+  <circle cx="64" cy="62" r="36" fill="#ae3b46" stroke="#862936" stroke-width="1"/>
+  <circle cx="64" cy="62" r="32" fill="none" stroke="#d9b397" stroke-width="1.2"/>
+  <circle cx="64" cy="62" r="27" fill="none" stroke="#d9b397" stroke-opacity=".55" stroke-width=".7"/>
+  <path d="M64 43 78 62 64 81 50 62Z" fill="none" stroke="#e8d1b4" stroke-width="1.5"/>
+  <path d="M64 49c-3 5-10 9-10 15 0 4 3 7 7 7 1 0 2 0 3-1 1 1 2 1 3 1 4 0 7-3 7-7 0-6-7-10-10-15Z M61 70h6l3 6H58Z" fill="#e8d1b4"/>
+  <circle cx="64" cy="62" r="50" clip-path="url(#face)" filter="url(#grain)" opacity=".035"/>
+</svg>

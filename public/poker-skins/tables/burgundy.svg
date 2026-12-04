@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="shade"><stop stop-color="#6e2440"/><stop offset="1" stop-color="#401126"/></radialGradient>
+    <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 1h6M0 4h6" stroke="#f6d5d7" stroke-opacity="0.045" stroke-width="1"/>
+      <path d="M1 0v6M4 0v6" stroke="#250a13" stroke-opacity="0.075" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="600" fill="url(#shade)"/>
+  <rect width="600" height="600" fill="url(#weave)"/>
+</svg>
